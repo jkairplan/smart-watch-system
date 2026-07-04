@@ -1,0 +1,39 @@
+server:
+  port: 9000
+
+spring:
+  datasource:
+    url: jdbc:mysql://127.0.0.1:3306/smart_watch?useUnicode=true&characterEncoding=utf-8&serverTimezone=Asia/Shanghai&useSSL=false&allowPublicKeyRetrieval=true
+    username: ${DB_USERNAME:root}
+    password: ${DB_PASSWORD:}
+    driver-class-name: com.mysql.cj.jdbc.Driver
+    hikari:
+      connection-timeout: 30000
+  jpa:
+    hibernate:
+      ddl-auto: update
+    show-sql: false
+    properties:
+      hibernate:
+        dialect: org.hibernate.dialect.MySQLDialect
+        format_sql: true
+
+app:
+  jwt:
+    secret: ${JWT_SECRET:your-secret-key-change-in-production}
+    expiration-ms: 28800000
+  cors:
+    origins: http://localhost:3000,http://localhost:3001
+  llm:
+    provider: deepseek
+    api-key: ${DEEPSEEK_API_KEY:}
+    base-url: https://api.deepseek.com
+    model: deepseek-chat
+
+socketio:
+  host: 0.0.0.0
+  port: 9090
+  max-frame-payload-length: 1048576
+
+file:
+  upload-dir: ${user.dir}/chat_uploads

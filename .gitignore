@@ -1,0 +1,47 @@
+# Dependencies
+node_modules/
+**/node_modules/
+
+# Build output
+dist/
+**/dist/
+build/
+
+# IDE
+.idea/
+.vscode/
+*.iml
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Environment & secrets
+.env
+.env.local
+**/.env
+**/.env.local
+
+# Uploads (user generated)
+backend-spring/chat_uploads/*.md
+backend-spring/chat_uploads/*.txt
+backend-spring/chat_uploads/*.docx
+backend-spring/chat_uploads/*.pdf
+backend-spring/chat_uploads/*.code-workspace
+!backend-spring/chat_uploads/.gitkeep
+
+# Logs
+*.log
+logs/
+
+# Maven
+target/
+**/target/
+
+# Python
+__pycache__/
+*.pyc
+
+# Temp
+*.tmp
+*.swp
