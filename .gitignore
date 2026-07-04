@@ -45,3 +45,10 @@ __pycache__/
 # Temp
 *.tmp
 *.swp
+
+# Large build artifacts
+*.zip
+admin-frontend.zip
+user-frontend.zip
+**/dist/
+dist/
